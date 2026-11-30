@@ -1,6 +1,36 @@
 {
-  "fetched_at": "2026-11-29T23:34:20.405705+00:00",
+  "fetched_at": "2026-11-30T18:33:59.339315+00:00",
   "entries": [
+    {
+      "id": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/",
+      "title": "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents",
+      "link": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/",
+      "published": "Tue, 01 Dec 2026 03:44:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+      "title": "What’s new in AI infrastructure and orchestration in November",
+      "link": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+      "published": "Mon, 30 Nov 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/",
+      "title": "Govern AI agents on GKE: a deep dive into Gemini platform agent governance",
+      "link": "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/",
+      "published": "Mon, 30 Nov 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/",
+      "title": "Ray-Kubernetes observability: Comprehensive logs, events, and TPU traces for Ray on GKE",
+      "link": "https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/",
+      "published": "Mon, 30 Nov 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense/",
+      "title": "Cloud CISO Perspectives: Security Summit 2026: A CISO's guide to machine-speed defense",
+      "link": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense/",
+      "published": "Mon, 30 Nov 2026 16:00:00 +0000"
+    },
     {
       "id": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise/",
       "title": "Built for trust and control: Powering the next wave of AI agents across Google Workspace and Google Cloud",
@@ -17,12 +47,6 @@
       "id": "https://cloud.google.com/blog/products/databases/alloydb-omni-integration-with-local-models/",
       "title": "Data + AI Anywhere: AlloyDB Omni integration with local models",
       "link": "https://cloud.google.com/blog/products/databases/alloydb-omni-integration-with-local-models/",
-      "published": "Mon, 23 Nov 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/data-analytics/how-sinch-migrated-from-snowflake-to-bigquery-to-power-ai/",
-      "title": "How Sinch modernized its enterprise data warehouse from Snowflake to BigQuery to power AI",
-      "link": "https://cloud.google.com/blog/products/data-analytics/how-sinch-migrated-from-snowflake-to-bigquery-to-power-ai/",
       "published": "Mon, 23 Nov 2026 17:00:00 +0000"
     },
     {
@@ -96,30 +120,6 @@
       "title": "What’s new with Google Cloud",
       "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
       "published": "Thu, 19 Nov 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/topics/partners/helping-our-partners-market-smarter-together-with-gemini/",
-      "title": "Helping our partners market smarter, together, with Gemini",
-      "link": "https://cloud.google.com/blog/topics/partners/helping-our-partners-market-smarter-together-with-gemini/",
-      "published": "Thu, 19 Nov 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/storage-data-transfer/cost-effective-ai-context-extraction-from-unstructured-gcs-data/",
-      "title": "Introducing object enrichments: Transform unstructured data into agent-ready context",
-      "link": "https://cloud.google.com/blog/products/storage-data-transfer/cost-effective-ai-context-extraction-from-unstructured-gcs-data/",
-      "published": "Thu, 19 Nov 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/networking/gke-dataplane-v2-in-place-migration/",
-      "title": "Introducing in-place migration to GKE Dataplane V2",
-      "link": "https://cloud.google.com/blog/products/networking/gke-dataplane-v2-in-place-migration/",
-      "published": "Thu, 19 Nov 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/",
-      "title": "ARMORY CASTLE Exploits vSphere",
-      "link": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/",
-      "published": "Thu, 19 Nov 2026 14:00:00 +0000"
     }
   ]
 }

@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-11-29T23:34:12.999817+00:00",
+  "fetched_at": "2026-11-30T18:33:51.995460+00:00",
   "entries": [
+    {
+      "id": "2026-11-27-Ported-still-relevant-guidance-from-2005-blog-posts",
+      "title": "Ported still-relevant guidance from 2005 blog posts",
+      "link": "https://developers.google.com/search/updates#november-2026",
+      "published": "Fri, 27 Nov 2026 00:00:00 +0000"
+    },
+    {
+      "id": "2026-11-27-Expanded-guidance-on-handling-404-errors",
+      "title": "Expanded guidance on handling 404 errors",
+      "link": "https://developers.google.com/search/updates#november-2026",
+      "published": "Fri, 27 Nov 2026 00:00:00 +0000"
+    },
+    {
+      "id": "2026-11-24-Added-a-ranking-section-to-the-Search-Central-documentation",
+      "title": "Added a ranking section to the Search Central documentation",
+      "link": "https://developers.google.com/search/updates#november-2026",
+      "published": "Tue, 24 Nov 2026 00:00:00 +0000"
+    },
+    {
+      "id": "2026-11-24-Added-documentation-about-generative-AI-controls-and-attribution",
+      "title": "Added documentation about generative AI controls and attribution",
+      "link": "https://developers.google.com/search/updates#november-2026",
+      "published": "Tue, 24 Nov 2026 00:00:00 +0000"
+    },
     {
       "id": "2026-11-23-Added-an-FAQ-to-the-back-button-hijacking-spam-policy",
       "title": "Added an FAQ to the back button hijacking spam policy",
