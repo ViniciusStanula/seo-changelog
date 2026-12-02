@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-01T08:13:57.869124+00:00",
+  "fetched_at": "2026-12-02T01:26:34.558890+00:00",
   "entries": [
+    {
+      "id": "2026-12-01-How-to-be-heard-within-the-AI-search-conversation",
+      "title": "How to be heard within the AI search conversation",
+      "link": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation",
+      "published": "Tue, 01 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "id": "2026-12-01-Deeper-insights-into-your-Search-generative-AI-and-property-group-performance-in-Search-Console",
+      "title": "Deeper insights into your Search generative AI and property group performance in Search Console",
+      "link": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+      "published": "Tue, 01 Dec 2026 00:00:00 +0000"
+    },
     {
       "id": "2026-11-16-New-filtering-and-reporting-capabilities-in-the-Search-Analytics-API",
       "title": "New filtering and reporting capabilities in the Search Analytics API",
@@ -48,18 +60,6 @@
       "title": "Search Central Live India 2026: Bengaluru, We're Coming (For Real This Time)",
       "link": "https://developers.google.com/search/blog/2026/09/search-central-live-india-2026",
       "published": "Mon, 14 Sep 2026 00:00:00 +0000"
-    },
-    {
-      "id": "2026-09-08-Search-Central-Live-is-coming-to-Bogota-and-Ciudad-de-México",
-      "title": "Search Central Live is coming to Bogota and Ciudad de México",
-      "link": "https://developers.google.com/search/blog/2026/09/search-central-live-mexico-and-colombia",
-      "published": "Tue, 08 Sep 2026 00:00:00 +0000"
-    },
-    {
-      "id": "2026-08-28-Update-to-the-Site-Reputation-Policy",
-      "title": "Update to the Site Reputation Policy",
-      "link": "https://developers.google.com/search/blog/2026/08/update-site-reputation-policy",
-      "published": "Fri, 28 Aug 2026 00:00:00 +0000"
     }
   ]
 }
