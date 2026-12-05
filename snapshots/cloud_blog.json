@@ -1,6 +1,36 @@
 {
-  "fetched_at": "2026-12-04T14:26:40.073537+00:00",
+  "fetched_at": "2026-12-05T00:25:31.708789+00:00",
   "entries": [
+    {
+      "id": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/",
+      "title": "A guide to improve your brand safety",
+      "link": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/",
+      "published": "Fri, 04 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
+      "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
+      "link": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
+      "published": "Fri, 04 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/",
+      "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
+      "link": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/",
+      "published": "Fri, 04 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "title": "What’s new with Google Cloud",
+      "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "published": "Fri, 04 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+      "published": "Fri, 04 Dec 2026 17:00:00 +0000"
+    },
     {
       "id": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
       "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
@@ -29,6 +59,12 @@
       "id": "https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/",
       "title": "Flattening PostgreSQL vector index memory with AlloyDB ScaNN",
       "link": "https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/",
+      "published": "Thu, 03 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
+      "title": "What’s new with Google Data Cloud",
+      "link": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
       "published": "Thu, 03 Dec 2026 17:00:00 +0000"
     },
     {
@@ -84,42 +120,6 @@
       "title": "From borderless data to borderless context: context engineering for cross-cloud agents",
       "link": "https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/",
       "published": "Tue, 01 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/",
-      "title": "Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)",
-      "link": "https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/",
-      "published": "Tue, 01 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations/",
-      "title": "Customers cite 319% ROI with Gemini in Google Security Operations",
-      "link": "https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations/",
-      "published": "Tue, 01 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/",
-      "title": "Bridge app-to-network diagnostics with Network Services Monitoring",
-      "link": "https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/",
-      "published": "Tue, 01 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/",
-      "title": "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents",
-      "link": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/",
-      "published": "Tue, 01 Dec 2026 03:44:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
-      "title": "What’s new in AI infrastructure and orchestration in November",
-      "link": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
-      "published": "Mon, 30 Nov 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/",
-      "title": "Govern AI agents on GKE: a deep dive into Gemini platform agent governance",
-      "link": "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/",
-      "published": "Mon, 30 Nov 2026 17:00:00 +0000"
     }
   ]
 }
