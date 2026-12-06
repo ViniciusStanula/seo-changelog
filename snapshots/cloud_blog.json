@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-05T23:39:57.165070+00:00",
+  "fetched_at": "2026-12-06T15:20:27.816436+00:00",
   "entries": [
+    {
+      "id": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "title": "What’s new with Google Cloud",
+      "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "published": "Fri, 04 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+      "published": "Fri, 04 Dec 2026 17:00:00 +0000"
+    },
     {
       "id": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/",
       "title": "A guide to improve your brand safety",
@@ -20,33 +32,21 @@
       "published": "Fri, 04 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-      "title": "What’s new with Google Cloud",
-      "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-      "published": "Fri, 04 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
-      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
-      "link": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
-      "published": "Fri, 04 Dec 2026 17:00:00 +0000"
-    },
-    {
       "id": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
       "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
       "link": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
       "published": "Thu, 03 Dec 2026 23:55:00 +0000"
     },
     {
-      "id": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/",
-      "title": "How state health agencies can tackle complex workflows with Gemini",
-      "link": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/",
+      "id": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
+      "title": "What’s new with Google Data Cloud",
+      "link": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
       "published": "Thu, 03 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/",
-      "title": "Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework",
-      "link": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/",
+      "id": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/",
+      "title": "How state health agencies can tackle complex workflows with Gemini",
+      "link": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/",
       "published": "Thu, 03 Dec 2026 17:00:00 +0000"
     },
     {
@@ -62,16 +62,10 @@
       "published": "Thu, 03 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
-      "title": "What’s new with Google Data Cloud",
-      "link": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
+      "id": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/",
+      "title": "Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework",
+      "link": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/",
       "published": "Thu, 03 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
-      "title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
-      "link": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
-      "published": "Wed, 02 Dec 2026 17:00:00 +0000"
     },
     {
       "id": "https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/",
@@ -80,9 +74,9 @@
       "published": "Wed, 02 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/",
-      "title": "Announcing Conversational Analytics for Bigtable and Firestore",
-      "link": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/",
+      "id": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
+      "title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
+      "link": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
       "published": "Wed, 02 Dec 2026 17:00:00 +0000"
     },
     {
@@ -98,6 +92,12 @@
       "published": "Wed, 02 Dec 2026 17:00:00 +0000"
     },
     {
+      "id": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/",
+      "title": "Announcing Conversational Analytics for Bigtable and Firestore",
+      "link": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/",
+      "published": "Wed, 02 Dec 2026 17:00:00 +0000"
+    },
+    {
       "id": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/",
       "title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
       "link": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/",
@@ -110,15 +110,15 @@
       "published": "Tue, 01 Dec 2026 18:30:00 +0000"
     },
     {
-      "id": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/",
-      "title": "Process your PDFs for scalable search and analytics with BigQuery document AI",
-      "link": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/",
+      "id": "https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/",
+      "title": "Bridge app-to-network diagnostics with Network Services Monitoring",
+      "link": "https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/",
       "published": "Tue, 01 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/",
-      "title": "From borderless data to borderless context: context engineering for cross-cloud agents",
-      "link": "https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/",
+      "id": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/",
+      "title": "Process your PDFs for scalable search and analytics with BigQuery document AI",
+      "link": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/",
       "published": "Tue, 01 Dec 2026 17:00:00 +0000"
     }
   ]
