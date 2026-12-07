@@ -1,6 +1,12 @@
 {
-  "fetched_at": "2026-12-06T23:47:08.780911+00:00",
+  "fetched_at": "2026-12-07T18:39:25.711828+00:00",
   "entries": [
+    {
+      "id": "2026-12-07-Ported-still-relevant-guidance-from-2006-blog-posts",
+      "title": "Ported still-relevant guidance from 2006 blog posts",
+      "link": "https://developers.google.com/search/updates#december-2026",
+      "published": "Mon, 07 Dec 2026 00:00:00 +0000"
+    },
     {
       "id": "2026-12-04-Added-button-label-options-and-a-new-button-attribute-to-the-favorites-documentation",
       "title": "Added button label options and a new button attribute to the favorites documentation",
