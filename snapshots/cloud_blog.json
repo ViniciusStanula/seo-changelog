@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T17:46:40.764292+00:00",
+  "fetched_at": "2026-12-09T03:06:40.263025+00:00",
   "entries": [
     {
       "id": "https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/",
@@ -14,12 +14,6 @@
       "published": "Tue, 08 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
-      "title": "How Airwallex ships real-time AI with Zipline and Bigtable",
-      "link": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
-      "published": "Tue, 08 Dec 2026 17:00:00 +0000"
-    },
-    {
       "id": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3/",
       "title": "Developer's guide to Nano Banana 3",
       "link": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3/",
@@ -29,6 +23,18 @@
       "id": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
       "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
       "link": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
+      "published": "Tue, 08 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
+      "title": "How Airwallex ships real-time AI with Zipline and Bigtable",
+      "link": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
+      "published": "Tue, 08 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/",
+      "title": "The ultimate Nano Banana 3 prompting guide",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/",
       "published": "Tue, 08 Dec 2026 17:00:00 +0000"
     },
     {
@@ -86,18 +92,6 @@
       "published": "Thu, 03 Dec 2026 23:55:00 +0000"
     },
     {
-      "id": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
-      "title": "What’s new with Google Data Cloud",
-      "link": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
-      "published": "Thu, 03 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/",
-      "title": "How state health agencies can tackle complex workflows with Gemini",
-      "link": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/",
-      "published": "Thu, 03 Dec 2026 17:00:00 +0000"
-    },
-    {
       "id": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/",
       "title": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
       "link": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/",
@@ -116,10 +110,16 @@
       "published": "Thu, 03 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/",
-      "title": "How Google Cloud uses AI to diagnose and repair data center hardware faster",
-      "link": "https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/",
-      "published": "Wed, 02 Dec 2026 17:00:00 +0000"
+      "id": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
+      "title": "What’s new with Google Data Cloud",
+      "link": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
+      "published": "Thu, 03 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/",
+      "title": "How state health agencies can tackle complex workflows with Gemini",
+      "link": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/",
+      "published": "Thu, 03 Dec 2026 17:00:00 +0000"
     }
   ]
 }
