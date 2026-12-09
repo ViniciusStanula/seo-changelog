@@ -1,6 +1,12 @@
 {
-  "fetched_at": "2026-12-09T03:06:30.965600+00:00",
+  "fetched_at": "2026-12-09T20:05:58.014272+00:00",
   "entries": [
+    {
+      "id": "2026-12-09-Generative-AI-performance-data-and-platform-properties-in-the-Search-Console-API",
+      "title": "Generative AI performance data and platform properties in the Search Console API",
+      "link": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+      "published": "Wed, 09 Dec 2026 00:00:00 +0000"
+    },
     {
       "id": "2026-12-01-How-to-be-heard-within-the-AI-search-conversation",
       "title": "How to be heard within the AI search conversation",
@@ -54,12 +60,6 @@
       "title": "Search Central Live Deep Dive Europe 2026: Meet the community speakers",
       "link": "https://developers.google.com/search/blog/2026/09/scl-dd-europe-2026-community-speakers",
       "published": "Wed, 16 Sep 2026 00:00:00 +0000"
-    },
-    {
-      "id": "2026-09-14-Search-Central-Live-India-2026:-Bengaluru,-We're-Coming-(For-Real-This-Time)",
-      "title": "Search Central Live India 2026: Bengaluru, We're Coming (For Real This Time)",
-      "link": "https://developers.google.com/search/blog/2026/09/search-central-live-india-2026",
-      "published": "Mon, 14 Sep 2026 00:00:00 +0000"
     }
   ]
 }

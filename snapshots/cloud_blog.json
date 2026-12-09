@@ -1,16 +1,64 @@
 {
-  "fetched_at": "2026-12-09T03:06:40.263025+00:00",
+  "fetched_at": "2026-12-09T20:06:06.447471+00:00",
   "entries": [
+    {
+      "id": "https://cloud.google.com/blog/products/databases/understanding-your-bigtable-traffic-with-bigtable-access-patterns/",
+      "title": "Deep dive Into Bigtable traffic: Troubleshoot latency and optimize queries",
+      "link": "https://cloud.google.com/blog/products/databases/understanding-your-bigtable-traffic-with-bigtable-access-patterns/",
+      "published": "Wed, 09 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/",
+      "title": "Accurate, trustworthy agents via OKF concepts and Apache Ossie models",
+      "link": "https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/",
+      "published": "Wed, 09 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/",
+      "title": "Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow",
+      "link": "https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/",
+      "published": "Wed, 09 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/topics/public-sector/one-year-of-gemini-on-genaimil/",
+      "title": "One year of Gemini on GenAI.mil",
+      "link": "https://cloud.google.com/blog/topics/public-sector/one-year-of-gemini-on-genaimil/",
+      "published": "Wed, 09 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/",
+      "title": "The latest governance, cost efficiency, and platform updates in Gemini",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/",
+      "published": "Wed, 09 Dec 2026 14:30:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/",
+      "title": "Scaling the Gemini agent for every business",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/",
+      "published": "Wed, 09 Dec 2026 14:30:00 +0000"
+    },
     {
       "id": "https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/",
       "title": "Building Twist, a multimodal content understanding platform",
       "link": "https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/",
-      "published": "Tue, 08 Dec 2026 17:00:00 +0000"
+      "published": "Wed, 09 Dec 2026 02:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/",
+      "title": "Bringing context to Gemini agent: Introducing 20+ partner plugins and 300+ connectors",
+      "link": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/",
+      "published": "Wed, 09 Dec 2026 01:00:00 +0000"
     },
     {
       "id": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/",
       "title": "Building a bug-fixing agent that proves its patches and gets better as it learns",
       "link": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/",
+      "published": "Tue, 08 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/",
+      "title": "The ultimate Nano Banana 3 prompting guide",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/",
       "published": "Tue, 08 Dec 2026 17:00:00 +0000"
     },
     {
@@ -29,12 +77,6 @@
       "id": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
       "title": "How Airwallex ships real-time AI with Zipline and Bigtable",
       "link": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
-      "published": "Tue, 08 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/",
-      "title": "The ultimate Nano Banana 3 prompting guide",
-      "link": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/",
       "published": "Tue, 08 Dec 2026 17:00:00 +0000"
     },
     {
@@ -78,48 +120,6 @@
       "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
       "link": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
       "published": "Fri, 04 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/",
-      "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
-      "link": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/",
-      "published": "Fri, 04 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
-      "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
-      "link": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
-      "published": "Thu, 03 Dec 2026 23:55:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/",
-      "title": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
-      "link": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/",
-      "published": "Thu, 03 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/",
-      "title": "Flattening PostgreSQL vector index memory with AlloyDB ScaNN",
-      "link": "https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/",
-      "published": "Thu, 03 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/",
-      "title": "Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework",
-      "link": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/",
-      "published": "Thu, 03 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
-      "title": "What’s new with Google Data Cloud",
-      "link": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
-      "published": "Thu, 03 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/",
-      "title": "How state health agencies can tackle complex workflows with Gemini",
-      "link": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/",
-      "published": "Thu, 03 Dec 2026 17:00:00 +0000"
     }
   ]
 }

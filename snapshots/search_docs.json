@@ -1,6 +1,12 @@
 {
-  "fetched_at": "2026-12-09T03:06:33.194486+00:00",
+  "fetched_at": "2026-12-09T20:05:59.711611+00:00",
   "entries": [
+    {
+      "id": "2026-12-09-Updated-guidance-on-allowing-Googlebot-to-fetch-explicit-video-files",
+      "title": "Updated guidance on allowing Googlebot to fetch explicit video files",
+      "link": "https://developers.google.com/search/updates#december-2026",
+      "published": "Wed, 09 Dec 2026 00:00:00 +0000"
+    },
     {
       "id": "2026-12-07-Ported-still-relevant-guidance-from-2006-blog-posts",
       "title": "Ported still-relevant guidance from 2006 blog posts",
