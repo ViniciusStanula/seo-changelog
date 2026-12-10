@@ -1,6 +1,66 @@
 {
-  "fetched_at": "2026-12-10T07:15:42.226950+00:00",
+  "fetched_at": "2026-12-10T22:03:40.825753+00:00",
   "entries": [
+    {
+      "id": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster/",
+      "title": "What's new with Cortex Framework: Build Gemini agents faster with ERP, CRM and edge data",
+      "link": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster/",
+      "published": "Thu, 10 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools/",
+      "title": "Dataflow in 2026: Scaling AI inference, resilient streaming, and open lakehouse workloads",
+      "link": "https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools/",
+      "published": "Thu, 10 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/",
+      "title": "Build and query Looker from Antigravity",
+      "link": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/",
+      "published": "Thu, 10 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/topics/public-sector/securing-the-agentic-era-against-complex-threats/",
+      "title": "Securing the agentic era against complex threats",
+      "link": "https://cloud.google.com/blog/topics/public-sector/securing-the-agentic-era-against-complex-threats/",
+      "published": "Thu, 10 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/identity-security/securing-the-ai-supply-chain-with-virustotal-and-wiz/",
+      "title": "Securing the agentic supply chain with VirusTotal and Wiz",
+      "link": "https://cloud.google.com/blog/products/identity-security/securing-the-ai-supply-chain-with-virustotal-and-wiz/",
+      "published": "Thu, 10 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
+      "title": "What’s new with Google Data Cloud",
+      "link": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
+      "published": "Thu, 10 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/",
+      "title": "How to choose the right architecture for your AI agents",
+      "link": "https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/",
+      "published": "Thu, 10 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/data-analytics/bigquery-fluid-scaling/",
+      "title": "How to make your agentic workloads in BigQuery cost-effective with fluid scaling",
+      "link": "https://cloud.google.com/blog/products/data-analytics/bigquery-fluid-scaling/",
+      "published": "Thu, 10 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/",
+      "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+      "link": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/",
+      "published": "Thu, 10 Dec 2026 10:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/topics/developers-practitioners/decision-models-in-adk/",
+      "title": "Decision models in ADK",
+      "link": "https://cloud.google.com/blog/topics/developers-practitioners/decision-models-in-adk/",
+      "published": "Thu, 10 Dec 2026 09:00:00 +0000"
+    },
     {
       "id": "https://cloud.google.com/blog/products/databases/understanding-your-bigtable-traffic-with-bigtable-access-patterns/",
       "title": "Deep dive Into Bigtable traffic: Troubleshoot latency and optimize queries",
@@ -26,9 +86,9 @@
       "published": "Wed, 09 Dec 2026 15:00:00 +0000"
     },
     {
-      "id": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/",
-      "title": "Bringing context to Gemini agent: Introducing 20+ partner plugins and 300+ connectors",
-      "link": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/",
+      "id": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/",
+      "title": "Scaling the Gemini agent for every business",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/",
       "published": "Wed, 09 Dec 2026 14:30:00 +0000"
     },
     {
@@ -38,9 +98,9 @@
       "published": "Wed, 09 Dec 2026 14:30:00 +0000"
     },
     {
-      "id": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/",
-      "title": "Scaling the Gemini agent for every business",
-      "link": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/",
+      "id": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/",
+      "title": "Bringing context to Gemini agent: Introducing 20+ partner plugins and 300+ connectors",
+      "link": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/",
       "published": "Wed, 09 Dec 2026 14:30:00 +0000"
     },
     {
@@ -60,66 +120,6 @@
       "title": "The ultimate Nano Banana 3 prompting guide",
       "link": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/",
       "published": "Tue, 08 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3/",
-      "title": "Developer's guide to Nano Banana 3",
-      "link": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3/",
-      "published": "Tue, 08 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
-      "title": "How Airwallex ships real-time AI with Zipline and Bigtable",
-      "link": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
-      "published": "Tue, 08 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
-      "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
-      "link": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
-      "published": "Tue, 08 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-the-ciso-role-preparedness-not-panic/",
-      "title": "Cloud CISO Perspectives: The CISO’s role in focusing on preparedness, not panic",
-      "link": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-the-ciso-role-preparedness-not-panic/",
-      "published": "Tue, 08 Dec 2026 16:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
-      "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
-      "link": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
-      "published": "Mon, 07 Dec 2026 23:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/",
-      "title": "Automating CI/CD and AgentOps for BigQuery data agents",
-      "link": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/",
-      "published": "Mon, 07 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-      "title": "What’s new with Google Cloud",
-      "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-      "published": "Fri, 04 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
-      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
-      "link": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
-      "published": "Fri, 04 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/",
-      "title": "A guide to improve your brand safety",
-      "link": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/",
-      "published": "Fri, 04 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
-      "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
-      "link": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
-      "published": "Fri, 04 Dec 2026 17:00:00 +0000"
     }
   ]
 }
