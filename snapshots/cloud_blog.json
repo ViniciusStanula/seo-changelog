@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T20:06:06.447471+00:00",
+  "fetched_at": "2026-12-10T07:15:42.226950+00:00",
   "entries": [
     {
       "id": "https://cloud.google.com/blog/products/databases/understanding-your-bigtable-traffic-with-bigtable-access-patterns/",
@@ -26,6 +26,12 @@
       "published": "Wed, 09 Dec 2026 15:00:00 +0000"
     },
     {
+      "id": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/",
+      "title": "Bringing context to Gemini agent: Introducing 20+ partner plugins and 300+ connectors",
+      "link": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/",
+      "published": "Wed, 09 Dec 2026 14:30:00 +0000"
+    },
+    {
       "id": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/",
       "title": "The latest governance, cost efficiency, and platform updates in Gemini",
       "link": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/",
@@ -42,12 +48,6 @@
       "title": "Building Twist, a multimodal content understanding platform",
       "link": "https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/",
       "published": "Wed, 09 Dec 2026 02:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/",
-      "title": "Bringing context to Gemini agent: Introducing 20+ partner plugins and 300+ connectors",
-      "link": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/",
-      "published": "Wed, 09 Dec 2026 01:00:00 +0000"
     },
     {
       "id": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/",
@@ -68,15 +68,15 @@
       "published": "Tue, 08 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
-      "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
-      "link": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
-      "published": "Tue, 08 Dec 2026 17:00:00 +0000"
-    },
-    {
       "id": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
       "title": "How Airwallex ships real-time AI with Zipline and Bigtable",
       "link": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
+      "published": "Tue, 08 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
+      "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
       "published": "Tue, 08 Dec 2026 17:00:00 +0000"
     },
     {

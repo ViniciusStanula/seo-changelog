@@ -1,6 +1,12 @@
 {
-  "fetched_at": "2026-12-09T20:06:02.101338+00:00",
+  "fetched_at": "2026-12-10T07:15:37.355118+00:00",
   "entries": [
+    {
+      "id": "tag:github.com,2008:Repository/53370988/v13.8.0",
+      "title": "v13.8.0",
+      "link": "https://github.com/GoogleChrome/lighthouse/releases/tag/v13.8.0",
+      "published": "2026-12-09T21:56:34Z"
+    },
     {
       "id": "tag:github.com,2008:Repository/53370988/v13.7.0",
       "title": "v13.7.0",
@@ -54,12 +60,6 @@
       "title": "v13.1.0",
       "link": "https://github.com/GoogleChrome/lighthouse/releases/tag/v13.1.0",
       "published": "2026-04-07T16:48:23Z"
-    },
-    {
-      "id": "tag:github.com,2008:Repository/53370988/v13.0.3",
-      "title": "v13.0.3",
-      "link": "https://github.com/GoogleChrome/lighthouse/releases/tag/v13.0.3",
-      "published": "2026-02-11T19:26:16Z"
     }
   ]
 }
