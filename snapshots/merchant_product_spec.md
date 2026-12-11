@@ -1506,9 +1506,9 @@ These attributes can be used together with the account shipping settings and ret
 * The currency must be in the ISO 4217 format. For example, USD for US dollars.
 * The decimal point must be a period (.). For example, 10.00 USD.
 
-### Return`[return]`
+### Returns`[returns]`
 
-**Optional** Used to configure your return policy at the product level. Learn more about the [Return `[return]`](https://support.google.com/merchants/answer/17081382)attribute. **Example** `US:90:IN_STORE:BY_MAIL:REFUND:EXCHANGE` **Syntax** This attribute uses the following sub-attributes:
+**Optional** Used to configure your return policy at the product level. Learn more about the [Returns `[returns]`](https://support.google.com/merchants/answer/17081382)attribute. **Example** `US:90:IN_STORE:BY_MAIL:REFUND:EXCHANGE` **Syntax** This attribute uses the following sub-attributes:
 
 * **Country**`**[country]**`**(Required)**
 * [ISO_3166-1](https://en.wikipedia.org/wiki/ISO_3166-1) country code
@@ -1553,13 +1553,13 @@ These attributes can be used together with the account shipping settings and ret
 * Submit this attribute if you want to override any account-level return policies for a single product.
 * Products with offer-level returns don’t require account-level return policies.
 * Name the sub-attributes you are using in the attribute header.
-* Return`[return]`attributes without an attribute header will assume the default attribute format:
+* Returns `[returns]`attributes without an attribute header will assume the default attribute format:
 1. Country`[country]`
 2. Window days`[window_days]`
 3. Item condition`[item_condition]`
 4. Method`[method]`
 5. Shipping fee `[shipping_fee]`
-* Use the Return`[return]`attribute sparingly. Use account-level return policies instead to manage the majority of your product catalog.
+* Use the Returns `[returns]`attribute sparingly. Use account-level return policies instead to manage the majority of your product catalog.
 
 ### Return policy label `[return_policy_label]`
 
