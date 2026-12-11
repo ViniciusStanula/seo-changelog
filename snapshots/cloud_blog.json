@@ -1,6 +1,42 @@
 {
-  "fetched_at": "2026-12-11T08:46:50.643105+00:00",
+  "fetched_at": "2026-12-11T22:57:45.037403+00:00",
   "entries": [
+    {
+      "id": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
+      "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
+      "link": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
+      "published": "Fri, 11 Dec 2026 21:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/",
+      "title": "Practical steps to harden your cloud against machine-speed account takeover",
+      "link": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/",
+      "published": "Fri, 11 Dec 2026 18:20:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "title": "What’s new with Google Cloud",
+      "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "published": "Fri, 11 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/",
+      "title": "Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini",
+      "link": "https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/",
+      "published": "Fri, 11 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/",
+      "title": "Build production-grade voice and video agents with Gemini with this reference architecture",
+      "link": "https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/",
+      "published": "Fri, 11 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks/",
+      "title": "Why AI pilots stall in the first few weeks, and how to keep them moving",
+      "link": "https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks/",
+      "published": "Fri, 11 Dec 2026 17:00:00 +0000"
+    },
     {
       "id": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster/",
       "title": "What's new with Cortex Framework: Build Gemini agents faster with ERP, CRM and edge data",
@@ -84,42 +120,6 @@
       "title": "One year of Gemini on GenAI.mil",
       "link": "https://cloud.google.com/blog/topics/public-sector/one-year-of-gemini-on-genaimil/",
       "published": "Wed, 09 Dec 2026 15:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/",
-      "title": "Scaling the Gemini agent for every business",
-      "link": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/",
-      "published": "Wed, 09 Dec 2026 14:30:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/",
-      "title": "The latest governance, cost efficiency, and platform updates in Gemini",
-      "link": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/",
-      "published": "Wed, 09 Dec 2026 14:30:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/",
-      "title": "Bringing context to Gemini agent: Introducing 20+ partner plugins and 300+ connectors",
-      "link": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/",
-      "published": "Wed, 09 Dec 2026 14:30:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/",
-      "title": "Building Twist, a multimodal content understanding platform",
-      "link": "https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/",
-      "published": "Wed, 09 Dec 2026 02:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/",
-      "title": "Building a bug-fixing agent that proves its patches and gets better as it learns",
-      "link": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/",
-      "published": "Tue, 08 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/",
-      "title": "The ultimate Nano Banana 3 prompting guide",
-      "link": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/",
-      "published": "Tue, 08 Dec 2026 17:00:00 +0000"
     }
   ]
 }
