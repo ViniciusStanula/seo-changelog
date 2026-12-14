@@ -712,13 +712,20 @@ Find these settings in the "Business details" tab.
 
 ### Certification `[certification]`
 
-**Required** for products that require certain certification information to be shown in your Shopping ads or free listings, for example due to local energy efficiency labeling regulations**** **Optional** for all other products Certifications, such as energy efficiency ratings, associated with your product. Available for the EU and EFTA countries and the UK. [Certification `[certification]`](https://support.google.com/merchants/answer/13528839). **Note** : For products targeting countries in the European Union and that are required to show graphical energy efficiency class labels, use the [certification `[certification]`](https://support.google.com/merchants/answer/13528839) attribute, which references the necessary graphical energy efficiency source data through the EU [EPREL](https://eprel.ec.europa.eu/screen/home) database. The [energy efficiency class `[energy_efficiency_class]`](https://support.google.com/merchants/answer/7562785) attributes are now only available for products that target Switzerland, Norway, or the United Kingdom. **Example** `EC:EPREL:123456` **Syntax** This attribute uses the following sub-attributes:
+**Required** for products that require certain certification information to be shown in your Shopping ads or free listings, for example due to local energy efficiency labeling regulations**** **Optional** for all other products Available for the EU and EFTA countries and the UK. Learn more about the [Certification `[certification]`](https://support.google.com/merchants/answer/13528839) attribute. **Note** : For products targeting countries in the EEA and that are required to show graphical energy efficiency class labels, use the [certification `[certification]`](https://support.google.com/merchants/answer/13528839) attribute, which references the necessary graphical energy efficiency source data through the EU [EPREL](https://eprel.ec.europa.eu/screen/home) database. The [energy efficiency class `[energy_efficiency_class]`](https://support.google.com/merchants/answer/7562785) attributes are now only available for products that target Switzerland or the United Kingdom. **Example** `EC:EPREL:123456` **Syntax** This attribute uses the following sub-attributes:
 
-* Authority `[certification_authority]` Certification authority. Only "EC" or "European_Commission" supported.
-* Name `[certification_name]` Name of the certification. Only "EPREL" supported.
-* Code `[certification_code]` Code of the certification. For example, for the EPREL certificate with the link https://eprel.ec.europa.eu/screen/product /dishwashers2019/123456 the code is 123456
+* Certification authority `[certification_authority]` Supported values
+* EC or European Commission `[EC]` or `[European_Comission]`
+* DESNZ `[UK_DESNZ]` or `[GOV_UK_DESNZ]`
+* Name `[certification_name]` Name of the certification. Supported values:
+* "EPREL"
+* GB Energy information `[GB_ENERGY_INFORMATION]`
+* Code `[certification_code]` Code of the certification. For example, for the EPREL certificate with the link https://eprel.ec.europa.eu/screen/product
+/dishwashers2019/123456 the code is 123456
+* Label link `[certification_label_link]`. URL to the energy label (UK only, when used for [Universal Commerce Protocol (UCP)](https://support.google.com/merchants/answer/16837055) checkout flows).
+* Document link `[certification_document_link]`. URL to the product information sheet (UK only, when used for [Universal Commerce Protocol (UCP)](https://support.google.com/merchants/answer/16837055) checkout flows).
 
-**Schema.org property** : No |  Consult EU energy efficiency regulations or any applicable local law to determine if you need to provide this attribute. This includes products covered by [EU energy labels](https://energy-efficient-products.ec.europa.eu/product-list_en), for example:
+**Schema.org property** : Yes (Learn more about [Merchant listing (Product, Offer) structured data](https://developers.google.com/search/docs/appearance/structured-data/merchant-listing) on Google Search Central) |  Consult applicable local law to determine if you need to provide this attribute. This includes products covered by [EU energy labels](https://energy-efficient-products.ec.europa.eu/product-list_en), for example:
 
 * Domestic ovens
 * Electronic displays such as televisions and other external monitors
@@ -773,7 +780,7 @@ Find these settings in the "Business details" tab.
 * Refurbished `[refurbished] `Professionally restored to working order, comes with a warranty, may or may not have the original packaging
 * Used `[used] `Previously used, original packaging opened or missing
 
-**Schema.org property** : `Yes` (Learn more about [Merchant listing (Product, Offer) structured data](https://developers.google.com/search/docs/appearance/structured-data/merchant-listing) on Google Search Central) |
+**Schema.org property** : `Yes` (Learn more about [Merchant listing (Product, Offer) structured data](https://developers.google.com/search/docs/appearance/structured-data/merchant-listing) on Google Search Central)
 
 ### Document link `[document_link]`
 
