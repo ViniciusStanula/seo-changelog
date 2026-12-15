@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-14T07:18:11.145447+00:00",
+  "fetched_at": "2026-12-15T00:47:56.103364+00:00",
   "entries": [
+    {
+      "id": "https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/",
+      "title": "Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits",
+      "link": "https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/",
+      "published": "Mon, 14 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/networking/gke-granular-nat/",
+      "title": "GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets",
+      "link": "https://cloud.google.com/blog/products/networking/gke-granular-nat/",
+      "published": "Mon, 14 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/",
+      "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/",
+      "published": "Mon, 14 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/",
+      "title": "Why “fast wrong answers” break autonomous AI — and the right approach to fix it",
+      "link": "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/",
+      "published": "Mon, 14 Dec 2026 13:00:00 +0000"
+    },
     {
       "id": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
       "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
@@ -96,30 +120,6 @@
       "title": "Decision models in ADK",
       "link": "https://cloud.google.com/blog/topics/developers-practitioners/decision-models-in-adk/",
       "published": "Thu, 10 Dec 2026 09:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/databases/understanding-your-bigtable-traffic-with-bigtable-access-patterns/",
-      "title": "Deep dive Into Bigtable traffic: Troubleshoot latency and optimize queries",
-      "link": "https://cloud.google.com/blog/products/databases/understanding-your-bigtable-traffic-with-bigtable-access-patterns/",
-      "published": "Wed, 09 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/",
-      "title": "Accurate, trustworthy agents via OKF concepts and Apache Ossie models",
-      "link": "https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/",
-      "published": "Wed, 09 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/",
-      "title": "Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow",
-      "link": "https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/",
-      "published": "Wed, 09 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/topics/public-sector/one-year-of-gemini-on-genaimil/",
-      "title": "One year of Gemini on GenAI.mil",
-      "link": "https://cloud.google.com/blog/topics/public-sector/one-year-of-gemini-on-genaimil/",
-      "published": "Wed, 09 Dec 2026 15:00:00 +0000"
     }
   ]
 }

@@ -1,65 +1,65 @@
 {
-  "fetched_at": "2026-12-14T07:18:07.072100+00:00",
+  "fetched_at": "2026-12-15T00:47:53.137370+00:00",
   "entries": [
     {
-      "id": "https://developer.chrome.com/blog/new-in-webgpu-155-156?hl=en",
-      "title": "What's New in WebGPU (Chrome 155-156)",
-      "link": "https://developer.chrome.com/blog/new-in-webgpu-155-156",
-      "published": "Wed, 07 Oct 2026 07:00:00 GMT"
+      "id": "https://developer.chrome.com/blog/d3d12-video-encoding?hl=en",
+      "title": "Direct3D 12 video encoding ships in Chrome on Windows",
+      "link": "https://developer.chrome.com/blog/d3d12-video-encoding",
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "https://developer.chrome.com/blog/jpeg-xl-in-chrome?hl=en",
-      "title": "Shipping JPEG XL in Chrome",
-      "link": "https://developer.chrome.com/blog/jpeg-xl-in-chrome",
-      "published": "Tue, 06 Oct 2026 07:00:00 GMT"
+      "id": "https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en",
+      "title": "Chrome DevTools' first year in the agentic era: How it all fits together",
+      "link": "https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026",
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "https://developer.chrome.com/blog/email-verification-october-2026?hl=en",
-      "title": "Email verification updates, October 2026",
-      "link": "https://developer.chrome.com/blog/email-verification-october-2026",
-      "published": "Mon, 05 Oct 2026 07:00:00 GMT"
+      "id": "https://developer.chrome.com/blog/devtools-agents-context-comments?hl=en",
+      "title": "Steer your coding agent from Chrome DevTools with agent context comments",
+      "link": "https://developer.chrome.com/blog/devtools-agents-context-comments",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "https://developer.chrome.com/blog/chrome-156-beta?hl=en",
-      "title": "Chrome 156 beta",
-      "link": "https://developer.chrome.com/blog/chrome-156-beta",
-      "published": "Wed, 30 Sep 2026 07:00:00 GMT"
+      "id": "https://developer.chrome.com/blog/css-wrapped-2026?hl=en",
+      "title": "CSS Wrapped 2026",
+      "link": "https://developer.chrome.com/blog/css-wrapped-2026",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "https://developer.chrome.com/blog/html-in-canvas-ot-changes?hl=en",
-      "title": "HTML-in-Canvas updates: Iterating toward a better Web API",
-      "link": "https://developer.chrome.com/blog/html-in-canvas-ot-changes",
-      "published": "Tue, 29 Sep 2026 07:00:00 GMT"
+      "id": "https://developer.chrome.com/blog/ai-shopify-webmcp-origin-trial?hl=en",
+      "title": "Shopify shares lessons from shipping WebMCP at scale",
+      "link": "https://developer.chrome.com/blog/ai-shopify-webmcp-origin-trial",
+      "published": "Wed, 02 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "https://developer.chrome.com/blog/connection-allowlist-announcement?hl=en",
-      "title": "Connection allowlists: Secure your web application's network access",
-      "link": "https://developer.chrome.com/blog/connection-allowlist-announcement",
-      "published": "Wed, 23 Sep 2026 07:00:00 GMT"
+      "id": "https://developer.chrome.com/blog/skills-in-gemini-in-chrome?hl=en",
+      "title": "Build and import agent skills in Gemini in Chrome",
+      "link": "https://developer.chrome.com/blog/skills-in-gemini-in-chrome",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT"
     },
     {
-      "id": "https://developer.chrome.com/blog/new-in-chrome-154?hl=en",
-      "title": "New in Chrome 154",
-      "link": "https://developer.chrome.com/blog/new-in-chrome-154",
-      "published": "Tue, 22 Sep 2026 07:00:00 GMT"
+      "id": "https://developer.chrome.com/blog/modern-web-guidance-recap?hl=en",
+      "title": "ICYMI: Modern Web Guidance is now stable",
+      "link": "https://developer.chrome.com/blog/modern-web-guidance-recap",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT"
     },
     {
-      "id": "https://developer.chrome.com/blog/new-in-devtools-october-2026?hl=en",
-      "title": "New in DevTools - October 2026",
-      "link": "https://developer.chrome.com/blog/new-in-devtools-october-2026",
-      "published": "Tue, 22 Sep 2026 07:00:00 GMT"
+      "id": "https://developer.chrome.com/blog/new-in-devtools-december-2026?hl=en",
+      "title": "New in DevTools - December 2026",
+      "link": "https://developer.chrome.com/blog/new-in-devtools-december-2026",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT"
     },
     {
-      "id": "https://developer.chrome.com/blog/split-view-api-extensions?hl=en",
-      "title": "Enhance multitasking extensions with the new Tabs Split View API",
-      "link": "https://developer.chrome.com/blog/split-view-api-extensions",
-      "published": "Wed, 16 Sep 2026 07:00:00 GMT"
+      "id": "https://developer.chrome.com/blog/cross-browser-by-default?hl=en",
+      "title": "Cross-browser by default: How Baseline fallbacks work in Modern Web Guidance",
+      "link": "https://developer.chrome.com/blog/cross-browser-by-default",
+      "published": "Thu, 12 Nov 2026 08:00:00 GMT"
     },
     {
-      "id": "https://developer.chrome.com/blog/chrome-155-beta?hl=en",
-      "title": "Chrome 155 beta",
-      "link": "https://developer.chrome.com/blog/chrome-155-beta",
-      "published": "Wed, 16 Sep 2026 07:00:00 GMT"
+      "id": "https://developer.chrome.com/blog/mwg-technical-deep-dive?hl=en",
+      "title": "Local vector search for coding agents: From 507 MB to a 7-line loop",
+      "link": "https://developer.chrome.com/blog/mwg-technical-deep-dive",
+      "published": "Thu, 12 Nov 2026 08:00:00 GMT"
     }
   ]
 }
