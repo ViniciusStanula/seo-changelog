@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-16T08:17:13.711748+00:00",
+  "fetched_at": "2026-12-16T16:47:09.252983+00:00",
   "entries": [
+    {
+      "id": "https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era/",
+      "title": "Accelerating research and scientific discovery in the agentic era",
+      "link": "https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era/",
+      "published": "Wed, 16 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany/",
+      "title": "Advancing sovereign hyperscaler innovation in Germany",
+      "link": "https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany/",
+      "published": "Wed, 16 Dec 2026 11:00:00 +0000"
+    },
     {
       "id": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
       "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
@@ -42,6 +54,12 @@
       "title": "From Lean to everyday QA: Formal methods for technical docs",
       "link": "https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/",
       "published": "Tue, 15 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/topics/developers-practitioners/how-to-run-governed-bigquery-forecasting-from-google-antigravity/",
+      "title": "How to run governed BigQuery forecasting from Google Antigravity",
+      "link": "https://cloud.google.com/blog/topics/developers-practitioners/how-to-run-governed-bigquery-forecasting-from-google-antigravity/",
+      "published": "Tue, 15 Dec 2026 12:58:00 +0000"
     },
     {
       "id": "https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/",
@@ -102,24 +120,6 @@
       "title": "Why AI pilots stall in the first few weeks, and how to keep them moving",
       "link": "https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks/",
       "published": "Fri, 11 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster/",
-      "title": "What's new with Cortex Framework: Build Gemini agents faster with ERP, CRM and edge data",
-      "link": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster/",
-      "published": "Thu, 10 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools/",
-      "title": "Dataflow in 2026: Scaling AI inference, resilient streaming, and open lakehouse workloads",
-      "link": "https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools/",
-      "published": "Thu, 10 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/",
-      "title": "Build and query Looker from Antigravity",
-      "link": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/",
-      "published": "Thu, 10 Dec 2026 17:00:00 +0000"
     }
   ]
 }
