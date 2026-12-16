@@ -718,7 +718,7 @@ Find these settings in the "Business details" tab.
 * EC or European Commission `[EC]` or `[European_Comission]`
 * DESNZ `[UK_DESNZ]` or `[GOV_UK_DESNZ]`
 * Name `[certification_name]` Name of the certification. Supported values:
-* "EPREL"
+* EPREL `[EPREL]`
 * GB Energy information `[GB_ENERGY_INFORMATION]`
 * Code `[certification_code]` Code of the certification. For example, for the EPREL certificate with the link https://eprel.ec.europa.eu/screen/product
 /dishwashers2019/123456 the code is 123456
