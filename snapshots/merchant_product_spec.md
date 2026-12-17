@@ -1272,16 +1272,16 @@ These attributes can be used together with the account shipping settings and ret
 * **Location group name`[location_group_name]` (Optional)**
 * **Service`[service]` (Optional)**
 * **Service class or shipping speed**
-* **[Price`[price]` ](https://support.google.com/merchants/answer/12471842)(Optional)**
+* **Price`[price]` (Optional)**
 * **Fixed shipping cost, including VAT if required**
-* **[Minimum handling time` [min_handling_time]`](https://support.google.com/merchants/answer/12472338)and [maximum handling time `[max_handling_time]`](https://support.google.com/merchants/answer/12472338) (Optional)**
+* **Minimum handling time` [min_handling_time]`and maximum handling time `[max_handling_time]` (Optional)**
 * **To specify handling time**
 * **Minimum transit time` [min_transit_time]` and maximum transit time `[max_transit_time]` (Optional)**
 * **To specify transit time**
-* **[Shipping transit business days`[shipping_transit_business_days]`](https://support.google.com/merchants/answer/16072858)(Optional)**
-* **[Shipping handling business days`[shipping_handling_business_days]`](https://support.google.com/merchants/answer/16072859)(Optional)**
-* **[Loyalty program label`[loyalty_program_label]`](https://support.google.com/merchants/answer/12922446)(Optional)**
-* **[Loyalty program tier label`[loyalty_tier_label]`](https://support.google.com/merchants/answer/12922446)(Optional)**
+* **Shipping transit business days`[shipping_transit_business_days]`(Optional)**
+* **Shipping handling business days`[shipping_handling_business_days]`(Optional)**
+* **Loyalty program label`[loyalty_program_label]`(Optional)**
+* **Loyalty program tier label`[loyalty_tier_label]`(Optional)**
 
 **Schema.org property:** `Yes `(Learn more about [Merchant listing (Product, Offer) structured data](https://developers.google.com/search/docs/appearance/structured-data/merchant-listing) on Google Search Central) |
 
