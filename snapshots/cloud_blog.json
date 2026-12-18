@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T21:39:54.384246+00:00",
+  "fetched_at": "2026-12-18T12:06:26.071138+00:00",
   "entries": [
     {
       "id": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
@@ -50,12 +50,6 @@
       "published": "Wed, 16 Dec 2026 18:30:00 +0000"
     },
     {
-      "id": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/",
-      "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI",
-      "link": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/",
-      "published": "Wed, 16 Dec 2026 17:00:00 +0000"
-    },
-    {
       "id": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
       "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
       "link": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
@@ -77,6 +71,12 @@
       "id": "https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/",
       "title": "Which ADK runtime control to choose and when",
       "link": "https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/",
+      "published": "Wed, 16 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/",
+      "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI",
+      "link": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/",
       "published": "Wed, 16 Dec 2026 17:00:00 +0000"
     },
     {
