@@ -1,17 +1,23 @@
 {
-  "fetched_at": "2026-12-18T21:28:15.733788+00:00",
+  "fetched_at": "2026-12-19T11:35:42.680925+00:00",
   "entries": [
+    {
+      "id": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/",
+      "title": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
+      "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/",
+      "published": "Fri, 18 Dec 2026 21:30:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/",
+      "title": "How 10 cybersecurity startups are turning autonomous defense into a growth engine",
+      "link": "https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/",
+      "published": "Fri, 18 Dec 2026 20:30:00 +0000"
+    },
     {
       "id": "https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/",
       "title": "How our field engineers fixed production issues faster with real-time agent evaluation",
       "link": "https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/",
       "published": "Fri, 18 Dec 2026 20:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
-      "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
-      "link": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
-      "published": ""
     },
     {
       "id": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
@@ -20,27 +26,15 @@
       "published": ""
     },
     {
-      "id": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
-      "title": "The year in Google Cloud - 2026",
-      "link": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
-      "published": "Fri, 18 Dec 2026 17:00:00 +0000"
+      "id": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+      "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
+      "link": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+      "published": ""
     },
     {
       "id": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
       "title": "88+ top gen AI how-to guides for enterprise",
       "link": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "published": "Fri, 18 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
-      "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
-      "link": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
-      "published": "Fri, 18 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/topics/public-sector/interoperability-and-choice-in-the-agentic-era/",
-      "title": "Interoperability and choice in the agentic era",
-      "link": "https://cloud.google.com/blog/topics/public-sector/interoperability-and-choice-in-the-agentic-era/",
       "published": "Fri, 18 Dec 2026 17:00:00 +0000"
     },
     {
@@ -50,8 +44,26 @@
       "published": "Fri, 18 Dec 2026 17:00:00 +0000"
     },
     {
+      "id": "https://cloud.google.com/blog/topics/public-sector/interoperability-and-choice-in-the-agentic-era/",
+      "title": "Interoperability and choice in the agentic era",
+      "link": "https://cloud.google.com/blog/topics/public-sector/interoperability-and-choice-in-the-agentic-era/",
+      "published": "Fri, 18 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
+      "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
+      "link": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
+      "published": "Fri, 18 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
+      "title": "The year in Google Cloud - 2026",
+      "link": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
+      "published": "Fri, 18 Dec 2026 17:00:00 +0000"
+    },
+    {
       "id": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
-      "title": "How we co-designed and trained the next fully open Olmo on Google Cloud TPUs",
+      "title": "Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)",
       "link": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
       "published": "Fri, 18 Dec 2026 16:30:00 +0000"
     },
@@ -107,18 +119,6 @@
       "id": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
       "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
       "link": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
-      "published": "Wed, 16 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/",
-      "title": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
-      "link": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/",
-      "published": "Wed, 16 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/",
-      "title": "The best of Cyber Defense Summit 2026, now on demand",
-      "link": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/",
       "published": "Wed, 16 Dec 2026 17:00:00 +0000"
     }
   ]
