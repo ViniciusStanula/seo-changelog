@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T20:45:32.283374+00:00",
+  "fetched_at": "2026-12-20T11:43:59.746835+00:00",
   "entries": [
     {
       "id": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/",
@@ -20,16 +20,22 @@
       "published": "Fri, 18 Dec 2026 20:00:00 +0000"
     },
     {
+      "id": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+      "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
+      "link": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+      "published": ""
+    },
+    {
       "id": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
       "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
       "link": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
       "published": ""
     },
     {
-      "id": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
-      "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
-      "link": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
-      "published": ""
+      "id": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "title": "What’s new with Google Cloud",
+      "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "published": "Fri, 18 Dec 2026 17:00:00 +0000"
     },
     {
       "id": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
@@ -38,9 +44,9 @@
       "published": "Fri, 18 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-      "title": "What’s new with Google Cloud",
-      "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "id": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
+      "title": "The year in Google Cloud - 2026",
+      "link": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
       "published": "Fri, 18 Dec 2026 17:00:00 +0000"
     },
     {
@@ -56,12 +62,6 @@
       "published": "Fri, 18 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
-      "title": "The year in Google Cloud - 2026",
-      "link": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
-      "published": "Fri, 18 Dec 2026 17:00:00 +0000"
-    },
-    {
       "id": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
       "title": "Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)",
       "link": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
@@ -74,9 +74,9 @@
       "published": "Fri, 18 Dec 2026 01:00:00 +0000"
     },
     {
-      "id": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/",
-      "title": "From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL",
-      "link": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/",
+      "id": "https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql/",
+      "title": "What’s new in PostgreSQL 19, now available in Cloud SQL",
+      "link": "https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql/",
       "published": "Thu, 17 Dec 2026 17:00:00 +0000"
     },
     {
@@ -86,15 +86,15 @@
       "published": "Thu, 17 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql/",
-      "title": "What’s new in PostgreSQL 19, now available in Cloud SQL",
-      "link": "https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql/",
-      "published": "Thu, 17 Dec 2026 17:00:00 +0000"
-    },
-    {
       "id": "https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/",
       "title": "1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL",
       "link": "https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/",
+      "published": "Thu, 17 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/",
+      "title": "From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL",
+      "link": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/",
       "published": "Thu, 17 Dec 2026 17:00:00 +0000"
     },
     {
@@ -116,9 +116,9 @@
       "published": "Wed, 16 Dec 2026 18:30:00 +0000"
     },
     {
-      "id": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
-      "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
-      "link": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
+      "id": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/",
+      "title": "The best of Cyber Defense Summit 2026, now on demand",
+      "link": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/",
       "published": "Wed, 16 Dec 2026 17:00:00 +0000"
     }
   ]
