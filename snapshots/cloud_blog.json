@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-21T14:27:57.140353+00:00",
+  "fetched_at": "2026-12-21T23:56:48.060756+00:00",
   "entries": [
+    {
+      "id": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+      "title": "What’s new in AI infrastructure and orchestration in December",
+      "link": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+      "published": "Mon, 21 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+      "link": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "published": "Mon, 21 Dec 2026 17:00:00 +0000"
+    },
     {
       "id": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/",
       "title": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
@@ -38,6 +50,12 @@
       "published": "Fri, 18 Dec 2026 17:00:00 +0000"
     },
     {
+      "id": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "published": "Fri, 18 Dec 2026 17:00:00 +0000"
+    },
+    {
       "id": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
       "title": "The year in Google Cloud - 2026",
       "link": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
@@ -53,12 +71,6 @@
       "id": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
       "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
       "link": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
-      "published": "Fri, 18 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "link": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
       "published": "Fri, 18 Dec 2026 17:00:00 +0000"
     },
     {
@@ -108,18 +120,6 @@
       "title": "From fragmented to fluid: Connecting data to build the agentic future",
       "link": "https://cloud.google.com/blog/topics/public-sector/from-fragmented-to-fluid-connecting-data-to-build-the-agentic-future/",
       "published": "Thu, 17 Dec 2026 07:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/",
-      "title": "Closing the loop from AI insights to action with one semantic model",
-      "link": "https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/",
-      "published": "Wed, 16 Dec 2026 18:30:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/",
-      "title": "The best of Cyber Defense Summit 2026, now on demand",
-      "link": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/",
-      "published": "Wed, 16 Dec 2026 17:00:00 +0000"
     }
   ]
 }
