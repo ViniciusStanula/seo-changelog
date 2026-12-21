@@ -1,6 +1,12 @@
 {
-  "fetched_at": "2026-12-20T20:57:25.386277+00:00",
+  "fetched_at": "2026-12-21T14:27:52.379711+00:00",
   "entries": [
+    {
+      "id": "https://developer.chrome.com/blog/view-transitions-mock?hl=en",
+      "title": "Polyfill view transitions with view-transitions-mock",
+      "link": "https://developer.chrome.com/blog/view-transitions-mock",
+      "published": "Thu, 17 Dec 2026 08:00:00 GMT"
+    },
     {
       "id": "https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en",
       "title": "Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more",
@@ -8,15 +14,15 @@
       "published": "Wed, 16 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
-      "title": "Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents",
-      "link": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents",
-      "published": "Tue, 15 Dec 2026 08:00:00 GMT"
-    },
-    {
       "id": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
       "title": "What's new in WebGPU (Chrome 157-160)",
       "link": "https://developer.chrome.com/blog/new-in-webgpu-157-160",
+      "published": "Tue, 15 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "id": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
+      "title": "Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents",
+      "link": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents",
       "published": "Tue, 15 Dec 2026 08:00:00 GMT"
     },
     {
@@ -32,15 +38,15 @@
       "published": "Fri, 11 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "https://developer.chrome.com/blog/css-wrapped-2026?hl=en",
-      "title": "CSS Wrapped 2026",
-      "link": "https://developer.chrome.com/blog/css-wrapped-2026",
-      "published": "Tue, 08 Dec 2026 08:00:00 GMT"
-    },
-    {
       "id": "https://developer.chrome.com/blog/devtools-agents-context-comments?hl=en",
       "title": "Steer your coding agent from Chrome DevTools with agent context comments",
       "link": "https://developer.chrome.com/blog/devtools-agents-context-comments",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "id": "https://developer.chrome.com/blog/css-wrapped-2026?hl=en",
+      "title": "CSS Wrapped 2026",
+      "link": "https://developer.chrome.com/blog/css-wrapped-2026",
       "published": "Tue, 08 Dec 2026 08:00:00 GMT"
     },
     {
@@ -54,12 +60,6 @@
       "title": "Build and import agent skills in Gemini in Chrome",
       "link": "https://developer.chrome.com/blog/skills-in-gemini-in-chrome",
       "published": "Tue, 17 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "id": "https://developer.chrome.com/blog/modern-web-guidance-recap?hl=en",
-      "title": "ICYMI: Modern Web Guidance is now stable",
-      "link": "https://developer.chrome.com/blog/modern-web-guidance-recap",
-      "published": "Fri, 13 Nov 2026 08:00:00 GMT"
     }
   ]
 }
