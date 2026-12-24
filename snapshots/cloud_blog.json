@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T22:27:37.969322+00:00",
+  "fetched_at": "2026-12-24T13:23:36.311975+00:00",
   "entries": [
     {
       "id": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
@@ -50,6 +50,12 @@
       "published": "Fri, 18 Dec 2026 17:00:00 +0000"
     },
     {
+      "id": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "published": "Fri, 18 Dec 2026 17:00:00 +0000"
+    },
+    {
       "id": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
       "title": "The year in Google Cloud - 2026",
       "link": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
@@ -65,12 +71,6 @@
       "id": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
       "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
       "link": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
-      "published": "Fri, 18 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "link": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
       "published": "Fri, 18 Dec 2026 17:00:00 +0000"
     },
     {
