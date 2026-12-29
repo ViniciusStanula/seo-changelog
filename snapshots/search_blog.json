@@ -1,6 +1,12 @@
 {
-  "fetched_at": "2026-12-29T01:23:49.263777+00:00",
+  "fetched_at": "2026-12-29T14:39:28.387943+00:00",
   "entries": [
+    {
+      "id": "2026-12-29-Thank-you,-2026!-(With-extra-confetti-and-rubber-chickens!)",
+      "title": "Thank you, 2026! (With extra confetti and rubber chickens!)",
+      "link": "https://developers.google.com/search/blog/2026/12/thank-you-2026",
+      "published": "Tue, 29 Dec 2026 00:00:00 +0000"
+    },
     {
       "id": "2026-12-09-Generative-AI-performance-data-and-platform-properties-in-the-Search-Console-API",
       "title": "Generative AI performance data and platform properties in the Search Console API",
@@ -54,12 +60,6 @@
       "title": "Announcing web multimodal Search performance reporting in Search Console",
       "link": "https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc",
       "published": "Thu, 24 Sep 2026 00:00:00 +0000"
-    },
-    {
-      "id": "2026-09-16-Search-Central-Live-Deep-Dive-Europe-2026:-Meet-the-community-speakers",
-      "title": "Search Central Live Deep Dive Europe 2026: Meet the community speakers",
-      "link": "https://developers.google.com/search/blog/2026/09/scl-dd-europe-2026-community-speakers",
-      "published": "Wed, 16 Sep 2026 00:00:00 +0000"
     }
   ]
 }
