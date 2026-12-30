@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T13:46:16.124815+00:00",
+  "fetched_at": "2026-12-30T23:08:38.519218+00:00",
   "entries": [
     {
       "id": "https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/",
@@ -8,15 +8,15 @@
       "published": "Mon, 28 Dec 2026 08:00:00 +0000"
     },
     {
-      "id": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
-      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
-      "link": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
-      "published": "Mon, 21 Dec 2026 17:00:00 +0000"
-    },
-    {
       "id": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
       "title": "What’s new in AI infrastructure and orchestration in December",
       "link": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+      "published": "Mon, 21 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+      "link": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
       "published": "Mon, 21 Dec 2026 17:00:00 +0000"
     },
     {
@@ -50,15 +50,15 @@
       "published": ""
     },
     {
-      "id": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-      "title": "What’s new with Google Cloud",
-      "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-      "published": "Fri, 18 Dec 2026 17:00:00 +0000"
-    },
-    {
       "id": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
       "title": "88+ top gen AI how-to guides for enterprise",
       "link": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "published": "Fri, 18 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "title": "What’s new with Google Cloud",
+      "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
       "published": "Fri, 18 Dec 2026 17:00:00 +0000"
     },
     {
